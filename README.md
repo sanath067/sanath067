@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3500&pause=1000&color=00B4D8&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Sanath+Shetty+%F0%9F%91%8B;Full+Stack+Developer;Machine+Learning+%26+GenAI;Final-year+ISE+student" alt="Animated intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3500&pause=1000&color=00B4D8&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Sanath+Shetty+%F0%9F%91%8B;Full+Stack+Developer;Machine+Learning+%26+GenAI;Final year+ISE+student" alt="Animated intro" />
 
 <img src="./desk.gif" width="600" alt="Animated pixel art of a developer coding at a desk" />
 
