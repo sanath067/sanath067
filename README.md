@@ -16,19 +16,62 @@
 
 ## 👨‍💻 About
 
-Final-year Information Science & Engineering student at NMAM Institute of Technology, looking for an internship in full-stack, ML or GenAI.
+Final year Information Science & Engineering student at NMAM Institute of Technology, looking for an internship in full-stack, ML or GenAI.
 
 ## 💼 Experience
 
-* **Full Stack Developer Intern, Langoor** (Jun–Aug 2026): built HelpDesk Pro, a ticketing platform with role-based access and analytics
-* **Machine Learning Intern, Manipal Institute of Technology** (Jun–Aug 2025): team-built credit card fraud detection app (ROC-AUC above 0.95)
+- **Full Stack Developer Intern, Langoor** (Jun–Aug 2026): • Built HelpDesk Pro, a full-stack ticketing platform with ticket assignment, comments, attachments and analytics dashboards.
+• Developed REST APIs with Express and TypeScript, using Prisma ORM, PostgreSQL and Supabase Storage for file uploads.
+• Implemented JWT authentication with refresh tokens, bcrypt hashing and role-based access control; deployed on Vercel and Render.
+
+- **Machine Learning Intern, Manipal Institute of Technology** (Jun–Aug 2025): • Collaborated with a team to develop a credit card fraud detection application using Python, Random Forest, and SMOTE to identify
+fraudulent transactions in imbalanced datasets.
+• Performed data preprocessing, feature engineering, and model tuning, achieving a ROC-AUC above 0.95.
+• Integrated the trained model into a Flask-based web application to enable real-time transaction classification.
 
 ## 🚀 Projects
 
-* **SustainFlow AI**: food loss, demand (R² 0.94) and spoilage prediction with SHAP explanations
-* **Secure RAG Assistant** (ongoing): role-aware document Q&A with cited answers
-* **Online Class Attention Tracker**: real-time attentiveness scoring with OpenCV and dlib
-* [**Car Insurance Claim Prediction**](https://github.com/sanath067/car-insurance-claim-prediction): Flask app that predicts claim risk
+### 🌱 [SustainFlow AI: AI decision support for food supply chains](https://github.com/sanath067/SustainFlow_AI)
+`Python` `Streamlit` `Scikit-learn` `LightGBM` `SHAP` `Pandas` `NumPy`
+
+- Built a 4 module dashboard with Random Forest food loss, LightGBM demand (R² 0.94) and Gradient Boosting spoilage (0.76 ROC-AUC) models.
+- Added a rule-based advisor with a risk-ranked decision matrix, price-markdown simulator, SHAP explanations and PDF reports.
+
+### 🔐 Secure RAG Assistant: role-aware document Q&A (ongoing)
+`Next.js` `TypeScript` `Supabase pgvector` `JWT` `bcrypt` `TOTP`
+
+- Building a RAG chatbot that filters content by user role before retrieval, so the LLM never sees restricted files, and cites its answers.
+- Adding JWT/bcrypt login with TOTP 2FA, prompt-injection defenses and an audit log.
+
+### 👀 [Online Class Attention Tracker](https://github.com/sanath067/student_attentiveness_tracker)
+`Python` `OpenCV` `dlib` `Flask`
+
+- Built a computer vision system that uses facial landmarks to score student attentiveness in real time.
+
+### 🚗 [Car Insurance Claim Prediction](https://github.com/sanath067/car-insurance-claim-prediction)
+`Python` `Flask` `Scikit-learn` `Pandas` `NumPy` `HTML`
+
+- Predicts whether a customer is likely to file a car insurance claim, using a web form.
+- Covers data preprocessing with missing-value imputation, label encoding and feature scaling.
+- Trained and compared Logistic Regression and Random Forest models using accuracy, ROC-AUC and confusion matrix..
+
+
+### 🔋 [Electric Vehicle Sales Analysis](https://github.com/sanath067/Electric_vehicle_analysis)
+`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `SciPy` `Jupyter`
+
+- Cleaned and explored EV data to study adoption trends, geographic distribution and vehicle types.
+- Visualised EV adoption over time and estimated the market size.
+
+### 💳 [Credit Card Fraud Detection](https://github.com/sanath067/credit-card-fraud-detection)
+`Python` `Flask` `Scikit-learn` `Pandas` `HTML` `CSS`
+
+- Web app that predicts whether a transaction is fraudulent or legitimate.
+- Shows the fraud probability for the details entered in a web form.
+
+### 🌐 [Personal Portfolio Website](https://github.com/sanath067/sanath_portofolio)
+`HTML` `CSS` `JavaScript`
+
+- Responsive site showcasing my education, internship, projects, skills and certifications.
 
 ## 🛠️ Skills
 
@@ -42,9 +85,8 @@ Final-year Information Science & Engineering student at NMAM Institute of Techno
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=sanath067&show\_icons=true&theme=tokyonight&hide\_border=true" alt="GitHub activity" />
+<img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=sanath067&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub activity" />
 
-<img height="180" src="https://streak-stats.demolab.com/?user=sanath067&theme=tokyonight&hide\_border=true" alt="GitHub streak" />
+<img height="180" src="https://streak-stats.demolab.com/?user=sanath067&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 </div>
-
