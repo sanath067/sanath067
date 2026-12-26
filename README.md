@@ -4,7 +4,7 @@
 
 <img src="./desk.gif" width="600" alt="Animated pixel art of a developer coding at a desk" />
 
-📞 +91 93805 87882 · ✉️ [sanathshetty030405@gmail.com](mailto:sanathshetty030405@gmail.com)
+📞 +91 93805 87882 · ✉️ [sanathshetty030405@gmail.com](mailto:sanathshetty030405@gmail.com) · 🌐 [Portfolio](https://sanath-protofolio.vercel.app)
 
 <a href="https://linkedin.com/in/sanath-shetty-b7895b289"><img src="https://skillicons.dev/icons?i=linkedin" width="45" alt="LinkedIn" /></a>
 <a href="https://github.com/sanath067"><img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub" /></a>
@@ -75,9 +75,11 @@ fraudulent transactions in imbalanced datasets.
 - Compared it with a SMOTE version, which more than doubled the false alarms, so the app uses the model without SMOTE.
 
 ### 🌐 [Personal Portfolio Website](https://github.com/sanath067/sanath_portofolio)
-`HTML` `CSS` `JavaScript`
+`HTML` `CSS` `JavaScript` `Vercel`
 
-- Responsive site showcasing my education, internship, projects, skills and certifications.
+**[🔗 Live site](https://sanath-protofolio.vercel.app)**
+
+- Responsive site showcasing my education, internships, projects, skills and certifications.
 
 ## 🛠️ Skills
 
