@@ -59,10 +59,13 @@ fraudulent transactions in imbalanced datasets.
 - Trained and compared Logistic Regression and Random Forest models; the selected Random Forest reaches 84% accuracy and 0.90 ROC-AUC.
 
 ### 🔋 [Electric Vehicle Sales Analysis](https://github.com/sanath067/Electric_vehicle_analysis)
-`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `SciPy` `Jupyter`
+`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `SciPy` `Jupyter` `Streamlit`
+
+**[🔗 Live demo](https://sanath-ev-analysis.streamlit.app)**
 
 - Cleaned and explored EV data to study trends by model year, geographic distribution and vehicle types.
 - Analysed 177,000+ vehicles registered in Washington State, treating unknown electric ranges as missing data.
+- Built an interactive dashboard to filter the vehicles by county, make, type and model year.
 - Forecast the number of EVs and compared it with newer official data, which showed the limits of simple growth curves.
 
 ### 💳 [Credit Card Fraud Detection](https://github.com/sanath067/credit-card-fraud-detection)
