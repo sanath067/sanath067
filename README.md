@@ -44,29 +44,34 @@ fraudulent transactions in imbalanced datasets.
 - Adding JWT/bcrypt login with TOTP 2FA, prompt-injection defenses and an audit log.
 
 ### 👀 [Online Class Attention Tracker](https://github.com/sanath067/student_attentiveness_tracker)
-`Python` `OpenCV` `dlib` `Flask`
+`Python` `OpenCV` `Flask` `SQLite` `Selenium`
 
-- Built a computer vision system that uses facial landmarks to score student attentiveness in real time.
+- Built a computer vision system that uses 68 facial landmarks to detect in real time if a student is active, distracted, looking away, asleep or absent.
+- Includes a Flask web app with student login and an admin dashboard that shows the time spent in each state.
 
 ### 🚗 [Car Insurance Claim Prediction](https://github.com/sanath067/car-insurance-claim-prediction)
-`Python` `Flask` `Scikit-learn` `Pandas` `NumPy` `HTML`
+`Python` `Flask` `Scikit-learn` `Pandas` `NumPy` `HTML` `Render`
+
+**[🔗 Live demo](https://car-insurance-claim-prediction-7nwr.onrender.com)**
 
 - Predicts whether a customer is likely to file a car insurance claim, using a web form.
 - Covers data preprocessing with missing-value imputation, label encoding and feature scaling.
-- Trained and compared Logistic Regression and Random Forest models using accuracy, ROC-AUC and confusion matrix..
-
+- Trained and compared Logistic Regression and Random Forest models; the selected Random Forest reaches 84% accuracy and 0.90 ROC-AUC.
 
 ### 🔋 [Electric Vehicle Sales Analysis](https://github.com/sanath067/Electric_vehicle_analysis)
 `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `SciPy` `Jupyter`
 
-- Cleaned and explored EV data to study adoption trends, geographic distribution and vehicle types.
-- Visualised EV adoption over time and estimated the market size.
+- Cleaned and explored EV data to study trends by model year, geographic distribution and vehicle types.
+- Analysed 177,000+ vehicles registered in Washington State, treating unknown electric ranges as missing data.
+- Forecast the number of EVs and compared it with newer official data, which showed the limits of simple growth curves.
 
 ### 💳 [Credit Card Fraud Detection](https://github.com/sanath067/credit-card-fraud-detection)
-`Python` `Flask` `Scikit-learn` `Pandas` `HTML` `CSS`
+`Python` `Flask` `XGBoost` `Scikit-learn` `Pandas` `HTML` `CSS` `Render`
 
-- Web app that predicts whether a transaction is fraudulent or legitimate.
-- Shows the fraud probability for the details entered in a web form.
+**[🔗 Live demo](https://credit-card-fraud-detection-wkd8.onrender.com)**
+
+- Web app that predicts whether a transaction is fraudulent and shows the fraud probability.
+- Trained an XGBoost model on simulated transactions, with 91% precision and 74% recall on 555,000+ later transactions.
 
 ### 🌐 [Personal Portfolio Website](https://github.com/sanath067/sanath_portofolio)
 `HTML` `CSS` `JavaScript`
