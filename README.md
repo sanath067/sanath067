@@ -37,6 +37,14 @@ fraudulent transactions in imbalanced datasets.
 - Built a 4 module dashboard with Random Forest food loss, LightGBM demand (R² 0.94) and Gradient Boosting spoilage (0.76 ROC-AUC) models.
 - Added a rule-based advisor with a risk-ranked decision matrix, price-markdown simulator, SHAP explanations and PDF reports.
 
+### 📅 [NMAMIT Venue Bookings](https://github.com/sanath067/nmamit-venue-bookings)
+`JavaScript` `HTML` `CSS` `Google Apps Script` `Google Sheets` `Google Sign-In` `Vercel`
+
+**[🔗 Live website](https://nmamit-venue-bookings.vercel.app)** (sign-in needs an `@nmamit.in` account)
+
+- Built a website where college users see all venue bookings in one calendar and request a venue, with Google Sheets as the database.
+- Added Google sign-in for college accounts, an admin page to accept or block requests, checks against double bookings, and left- and right-hand modes for phones.
+
 ### 🔐 Secure RAG Assistant: role-aware document Q&A (ongoing)
 `Next.js` `TypeScript` `Supabase pgvector` `JWT` `bcrypt` `TOTP`
 
