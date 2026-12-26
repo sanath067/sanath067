@@ -66,12 +66,13 @@ fraudulent transactions in imbalanced datasets.
 - Forecast the number of EVs and compared it with newer official data, which showed the limits of simple growth curves.
 
 ### 💳 [Credit Card Fraud Detection](https://github.com/sanath067/credit-card-fraud-detection)
-`Python` `Flask` `XGBoost` `Scikit-learn` `Pandas` `HTML` `CSS` `Render`
+`Python` `Flask` `Scikit-learn` `Random Forest` `SMOTE` `Pandas` `HTML` `CSS` `Render`
 
 **[🔗 Live demo](https://credit-card-fraud-detection-wkd8.onrender.com)**
 
-- Web app that predicts whether a transaction is fraudulent and shows the fraud probability.
-- Trained an XGBoost model on simulated transactions, with 91% precision and 74% recall on 555,000+ later transactions.
+- Web app that predicts whether a transaction is fraudulent and shows a fraud score.
+- Trained a Random Forest on simulated transactions, with 91% precision, 76% recall and 0.99 ROC-AUC on 555,000+ later transactions.
+- Compared it with a SMOTE version, which more than doubled the false alarms, so the app uses the model without SMOTE.
 
 ### 🌐 [Personal Portfolio Website](https://github.com/sanath067/sanath_portofolio)
 `HTML` `CSS` `JavaScript`
